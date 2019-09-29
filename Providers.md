@@ -14,7 +14,6 @@ Let's see an example:
   "my_first_provider": {
     "name": "MyProvider1",
     "enabled": true,
-    "enabled_in_list": true,
     "languages": ["en"],
     "base_url": "https://www.my-provider.com/search/",
     "response_type": "text",
@@ -47,7 +46,6 @@ Let's see an example:
   "my_second_provider": {
     "name": "MyProvider2",
     "enabled": true,
-    "enabled_in_list": true,
     "languages": [
       "en"
     ],
@@ -162,7 +160,6 @@ Here is the provider for [Legit Torrent](http://www.legittorrents.info/index.php
     "legittorrents": {
     "name": "Legit Torrents",
     "enabled": true,
-    "enabled_in_list": false,
     "languages": [
       "en"
     ],
